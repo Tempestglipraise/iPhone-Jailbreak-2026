@@ -6,7 +6,7 @@ Full version with all premium features unlocked. Experience advanced customizati
 
 Download
 
-LINK: https://telegra.ph/Github-Software-Crack-09-18
+LINK: https://telegra.ph/Github-Software-Crack-Windows-and-MacOS-11-28
 
 
 Installation:
